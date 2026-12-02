@@ -248,7 +248,7 @@ function money(amount: unknown, currency: unknown) {
 
     <n-layout-footer class="checkout-footer">
       <span>{{ t('checkout.copyright') }}</span>
-      <a href="https://github.com/tgdash/HashPay" target="_blank" rel="noreferrer">HashPay</a>
+      <a href="https://anonymh.top" target="_blank" rel="noreferrer">Anonymh</a>
     </n-layout-footer>
 
     <n-modal
